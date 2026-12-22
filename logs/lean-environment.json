@@ -1,0 +1,51 @@
+{
+  "archive_sha256": "6934b4a6f870518678bfad3f3e31ad2c503ae27046b30e0ef27716bac869b3aa",
+  "coverage": "Source comparison only for Mathlib. Other packages are local fingerprints. No independent compiler or dependency rebuild.",
+  "local_mathlib_sources_matching_archive": {
+    "count": 9409,
+    "index_sha256": "e4a3e17bd1f75e96d65a392ab0cbf2b42fcd340a666c1fb86053aa6bb5ca9a03"
+  },
+  "mathlib_git_archive": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "package_source_fingerprints": {
+    "Cli": {
+      "count": 5,
+      "index_sha256": "bdae7710285b04540fc59c5c7706f467c9f52bad604eef85772f32dd293758ab"
+    },
+    "LeanSearchClient": {
+      "count": 8,
+      "index_sha256": "3daf173643a57d4b93803b59a8abb9c6a53916113cb8dc6bfa3bc415ddb85e72"
+    },
+    "Qq": {
+      "count": 28,
+      "index_sha256": "5aab61c24ce09db0d39fbe357749ee255a4b09c7f613e54f6349c36ad12607df"
+    },
+    "aesop": {
+      "count": 250,
+      "index_sha256": "05ad7b08c30304847514f2cab51c8a2a292c106429cc5541f7acf390c6d7eb4c"
+    },
+    "batteries": {
+      "count": 293,
+      "index_sha256": "ea2aac6dd32edbb0f18ab0d16fe7156bf7e4442e8a968a0435a4e44080cf7a03"
+    },
+    "importGraph": {
+      "count": 117,
+      "index_sha256": "6f6fc1d9b19bc67a5acc7d0eb594f215b54a548098e2a7355f0a1181d90cab4c"
+    },
+    "plausible": {
+      "count": 28,
+      "index_sha256": "9acc55b65b84feb71a4d8f0d253694b4b5c375080dc5dac7b8feaf3e6d319fc0"
+    },
+    "proofwidgets": {
+      "count": 49,
+      "index_sha256": "afac82676e11f21ddb0c6c9e390078454ec7ffa36e5e5ccd6f7664078feeb147"
+    }
+  },
+  "shared_libraries": {
+    "libInit_shared.so": "f2dbc06a2e94152ecd3a327c5a7c5bb5b0cf28a9cb99b14fcc02e1199d83c6dd",
+    "libLake_shared.so": "ab4703efb66cc9961e2feb6a1f5f07f726051b200daaf3ee5fa2cd7cf1f3149c",
+    "libleanshared.so": "56ded81cf7e8314eaa45126b793749b574a7dfe82f780b5412704a53faebce5e",
+    "libleanshared_1.so": "88b7e9c6d3d17f06fd97ca25c788afd1d9d7230c150f1a1bbdce453ba2b50ac1",
+    "libleanshared_2.so": "e6cff642c5c8e2d5e2a04074e26d80ca768b519c9d7d5845f71cbcef02ae7644",
+    "libleanshared_3.so": "ed13b646a0ee8ee6e5ad2f4563fd6ee28dc93a7cddb67b1b74747e72a93f4164"
+  }
+}

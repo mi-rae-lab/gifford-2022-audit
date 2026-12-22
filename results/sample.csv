@@ -1,0 +1,6 @@
+measure,n,total,mean,min,max,printed
+implant_age_years,10,23.3,2.33,1.1,5.8,2.3
+enrollment_age_years,10,116.6,11.66,8.5,15.3,11.7
+distance_mm,9,4.67,0.5188888888888888888888888889,0.38,0.73,0.52
+active,10,212,21.2,18,22,21.2
+maxima,10,111,11.1,8,14,11.1

@@ -1,0 +1,63 @@
+id,task,map,panel,band_from_left,electrode,low_edge,high_edge,unit,method,source,doi,url
+BF11a_1,Both,all on 16-of-m,row 1 from top,1,22,188,313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_2,Both,all on 16-of-m,row 1 from top,2,21,313,438,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_3,Both,all on 16-of-m,row 1 from top,3,20,438,563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_4,Both,all on 16-of-m,row 1 from top,4,19,563,688,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_5,Both,all on 16-of-m,row 1 from top,5,18,688,813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_6,Both,all on 16-of-m,row 1 from top,6,17,813,938,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_7,Both,all on 16-of-m,row 1 from top,7,16,938,1063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_8,Both,all on 16-of-m,row 1 from top,8,15,1063,1188,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_9,Both,all on 16-of-m,row 1 from top,9,14,1188,1313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_10,Both,all on 16-of-m,row 1 from top,10,13,1313,1563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_11,Both,all on 16-of-m,row 1 from top,11,12,1563,1813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_12,Both,all on 16-of-m,row 1 from top,12,11,1813,2063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_13,Both,all on 16-of-m,row 1 from top,13,10,2063,2313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_14,Both,all on 16-of-m,row 1 from top,14,9,2313,2688,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_15,Both,all on 16-of-m,row 1 from top,15,8,2688,3063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_16,Both,all on 16-of-m,row 1 from top,16,7,3063,3563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_17,Both,all on 16-of-m,row 1 from top,17,6,3563,4063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_18,Both,all on 16-of-m,row 1 from top,18,5,4063,4688,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_19,Both,all on 16-of-m,row 1 from top,19,4,4688,5313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_20,Both,all on 16-of-m,row 1 from top,20,3,5313,6063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_21,Both,all on 16-of-m,row 1 from top,21,2,6063,6938,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF11a_22,Both,all on 16-of-m,row 1 from top,22,1,6938,7938,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_1,Both,16 CIS,row 2 from top,1,21,188,313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_2,Both,16 CIS,row 2 from top,2,20,313,438,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_3,Both,16 CIS,row 2 from top,3,19,438,563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_4,Both,16 CIS,row 2 from top,4,17,563,813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_5,Both,16 CIS,row 2 from top,5,16,813,1063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_6,Both,16 CIS,row 2 from top,6,15,1063,1313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_7,Both,16 CIS,row 2 from top,7,13,1313,1563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_8,Both,16 CIS,row 2 from top,8,12,1563,1813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_9,Both,16 CIS,row 2 from top,9,11,1813,2188,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_10,Both,16 CIS,row 2 from top,10,9,2188,2688,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_11,Both,16 CIS,row 2 from top,11,8,2688,3188,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_12,Both,16 CIS,row 2 from top,12,7,3188,3813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_13,Both,16 CIS,row 2 from top,13,5,3813,4563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_14,Both,16 CIS,row 2 from top,14,4,4563,5438,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_15,Both,16 CIS,row 2 from top,15,3,5438,6563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF12a_16,Both,16 CIS,row 2 from top,16,1,6563,7938,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_1,Both,12 CIS,row 3 from top,1,22,188,313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_2,Both,12 CIS,row 3 from top,2,21,313,563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_3,Both,12 CIS,row 3 from top,3,19,563,813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_4,Both,12 CIS,row 3 from top,4,17,813,1063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_5,Both,12 CIS,row 3 from top,5,15,1063,1313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_6,Both,12 CIS,row 3 from top,6,13,1313,1688,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_7,Both,12 CIS,row 3 from top,7,11,1688,2188,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_8,Both,12 CIS,row 3 from top,8,9,2188,2813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_9,Both,12 CIS,row 3 from top,9,7,2813,3688,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_10,Both,12 CIS,row 3 from top,10,5,3688,4813,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_11,Both,12 CIS,row 3 from top,11,4,4813,6188,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF13a_12,Both,12 CIS,row 3 from top,12,3,6188,7938,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_1,Both,8 CIS,row 4 from top,1,22,188,438,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_2,Both,8 CIS,row 4 from top,2,19,438,688,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_3,Both,8 CIS,row 4 from top,3,16,688,1063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_4,Both,8 CIS,row 4 from top,4,13,1063,1563,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_5,Both,8 CIS,row 4 from top,5,10,1563,2313,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_6,Both,8 CIS,row 4 from top,6,7,2313,3438,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_7,Both,8 CIS,row 4 from top,7,4,3438,5188,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF14a_8,Both,8 CIS,row 4 from top,8,1,5188,7938,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF15a_1,Both,4 CIS,row 5 from top,1,20,188,1063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF15a_2,Both,4 CIS,row 5 from top,2,14,1063,2063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF15a_3,Both,4 CIS,row 5 from top,3,8,2063,4063,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1
+BF15a_4,Both,4 CIS,row 5 from top,4,2,4063,7938,Hz implicit,Printed labels in nominal diagram,"PMC9488908 Fig. 1, PDF p. 3",10.1121/10.0013428,https://pmc.ncbi.nlm.nih.gov/articles/PMC9488908/#f1

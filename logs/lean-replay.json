@@ -1,0 +1,1002 @@
+{
+  "altered_export": {
+    "alteration": "Use theorem statement as its proof",
+    "checks": [
+      {
+        "command": [
+          "leanchecker",
+          "--from-export",
+          "audit.ndjson"
+        ],
+        "exit": 1,
+        "messages": "Lean default kernel rejects the solution: while replaying declaration 'Audit.adjIncreases':\n(kernel) declaration type mismatch, 'Audit.adjIncreases' has type\n  Prop\nbut it is expected to have type\n  ∀ {m : Nat}, Ne m 0 → StrictMonoOn (Audit.adj m) (Set.Icc 0 1)\n",
+        "observation": "Rejected the altered target",
+        "seconds": 44.02,
+        "stdout_file": null
+      },
+      {
+        "command": [
+          "leanchecker-paranoid",
+          "--from-export",
+          "audit.ndjson"
+        ],
+        "exit": 1,
+        "messages": "Lean default kernel rejects the solution: while replaying declaration 'Audit.adjIncreases':\n(kernel) declaration type mismatch, 'Audit.adjIncreases' has type\n  Prop\nbut it is expected to have type\n  forall {m : Nat}, (Ne.{1} Nat m (OfNat.ofNat.{0} Nat 0 (instOfNatNat 0))) -> (StrictMonoOn.{0, 0} Real Real Real.instPreorder Real.instPreorder (Audit.adj m) (Set.Icc.{0} Real Real.instPreorder (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero)) (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne))))\n",
+        "observation": "Rejected the altered target",
+        "seconds": 51.76,
+        "stdout_file": null
+      },
+      {
+        "command": [
+          "lean4lean",
+          "--import",
+          "audit.ndjson"
+        ],
+        "exit": 1,
+        "messages": "PANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1376:4: invalid environment extension has been accessed\nbacktrace:\nPANIC at _private.Lean.Environment.0.Lean.EnvExtension.getStateImpl Lean.Environment:1376:4: invalid environment extension has been accessed\nbacktrace:\nuncaught exception: at Audit.adjIncreases: (kernel) declaration type mismatch, 'Audit.adjIncreases' has type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  Prop\nbut it is expected to have type\n  [Error pretty printing expression: (`Inhabited.default` for `IO.Error`). Falling back to raw printer.]\n  forall {m : Nat}, (Ne.{1} Nat m (OfNat.ofNat.{0} Nat 0 (instOfNatNat 0))) -> (StrictMonoOn.{0, 0} Real Real Real.instPreorder Real.instPreorder (Audit.adj m) (Set.Icc.{0} Real Real.instPreorder (OfNat.ofNat.{0} Real 0 (Zero.toOfNat0.{0} Real Real.instZero)) (OfNat.ofNat.{0} Real 1 (One.toOfNat1.{0} Real Real.instOne))))",
+        "observation": "Reported target type mismatch with a diagnostic panic",
+        "redaction": "Stack addresses omitted",
+        "seconds": 62.6,
+        "stdout_file": null
+      },
+      {
+        "command": [
+          "nanoda_bin",
+          "allowed.json"
+        ],
+        "exit": 101,
+        "messages": "\nthread 'thread_0' (283) panicked at src/tc.rs:985:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+        "observation": "Definitional equality assertion failure during negative control",
+        "seconds": 9.87,
+        "stdout_file": null
+      },
+      {
+        "command": [
+          "con-ron",
+          "--verified",
+          "--jobs=6",
+          "audit.ndjson"
+        ],
+        "exit": 1,
+        "messages": "con-ron: rejected: type mismatch in theorem [at theorem Audit.adjIncreases, fold position 6773] (--verified) t=3.345s\n",
+        "observation": "Rejected the altered target",
+        "seconds": 3.36,
+        "stdout_file": null
+      },
+      {
+        "command": [
+          "con-leche",
+          "--verified",
+          "--jobs=6",
+          "audit.ndjson"
+        ],
+        "exit": 1,
+        "messages": "con-leche: stats: phases: parse 0.7s (index 0.0s), check 0.6s\ncon-leche: stats: check pool: 0.689s wall, 6 workers, 6774 records, busy 4.112s (99.3%); tail 0.002s after the last start, 6 busy then, 0.006s worker-time in it (45.6%)\ncon-leche: stats: peak RSS 0.50 GiB\ncon-leche: invalid: type mismatch in theorem Audit.adjIncreases [at theorem Audit.adjIncreases, fold position 6773] (--verified) t=1.4s\n",
+        "observation": "Rejected the altered target",
+        "seconds": 1.44,
+        "stdout_file": null
+      }
+    ],
+    "name": "Audit.adjIncreases",
+    "new_value": 522643,
+    "old_value": 522829,
+    "sha256": "ccc254d3060ed9c627bd207687c0933ebbadcdc63be6cf76641016e541d97fb8"
+  },
+  "binary_sha256": {
+    "con-leche": "4f427da707e247bb9fc63e67ec92fdde3dd73a172d3945af84bec56485324f06",
+    "con-ron": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+    "lake": "2242a9c340f63af2aab8b8475030e2fcffaa3f24a46ce6851747a797e9e6b429",
+    "lean": "d42bdbe506509e88ecadfef183c0df6f55ddb4dd0c7a9933cb224000c0688490",
+    "lean4lean": "baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97",
+    "leanchecker": "437c52be453b0bd769f2c9f852f4a8f1668888a8e7c50b063722e534c5993dd0",
+    "leanchecker-paranoid": "cbe6b406cfd5749fd901d8cda759efb688af63b07cedb425d72e6bfef71fe559",
+    "leanexport": "4f5226680a15811444273975284fcb78cf7f8e6af7afa6312ab41a5b945b8542",
+    "nanoda_bin": "5c34d6124b19dfd23c7d0377b520893cf8adec5c23fa0c809dde9e38eb201ffe"
+  },
+  "builds": {
+    "A": {
+      "commands": [
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Kernel.olean",
+            "Kernel.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.84,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Fisher.olean",
+            "Fisher.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.71,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Student.olean",
+            "Student.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.74,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "FisherLaw.olean",
+            "FisherLaw.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.61,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Angular.olean",
+            "Angular.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 3.23,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Scores.olean",
+            "Scores.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 2.73,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Paired.olean",
+            "Paired.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.59,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Squares.olean",
+            "Squares.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.61,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Sidak.olean",
+            "Sidak.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.34,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Witnesses.olean",
+            "Witnesses.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.17,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Recheck.olean",
+            "Recheck.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.29,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "Inventory.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.75,
+          "stdout_file": "inventory.ndjson"
+        },
+        {
+          "command": [
+            "leanexport",
+            "Recheck",
+            "--",
+            "Audit.adjIncreases",
+            "Audit.angleBounds",
+            "Audit.angularSupports",
+            "Audit.babyCisRau",
+            "Audit.babyDzExclusion",
+            "Audit.babyRauSeparation",
+            "Audit.babyWitness",
+            "Audit.betaJacobian",
+            "Audit.cancelCorrection",
+            "Audit.cncClosedBox",
+            "Audit.cncCorner",
+            "Audit.cncDzExclusion",
+            "Audit.cncEtaExclusion",
+            "Audit.cncMaximaRau",
+            "Audit.coordInverse",
+            "Audit.coordRange",
+            "Audit.correctedRatio",
+            "Audit.correlationBound",
+            "Audit.cosEnvelope",
+            "Audit.covariancePSD",
+            "Audit.differenceBounds",
+            "Audit.differentMinima",
+            "Audit.equalMarginalFit",
+            "Audit.etaFromMeans",
+            "Audit.fCritical",
+            "Audit.fDerivative",
+            "Audit.fEndpoints",
+            "Audit.fSlice",
+            "Audit.fUnitMass",
+            "Audit.fUpperDecreases",
+            "Audit.fisherLaw",
+            "Audit.futureDivergence",
+            "Audit.halfStep",
+            "Audit.intervalAmbiguity",
+            "Audit.invertEta",
+            "Audit.latentAmbiguity",
+            "Audit.lowerRaw",
+            "Audit.marginalExamples",
+            "Audit.massPositive",
+            "Audit.maximaSensitivity",
+            "Audit.moreTests",
+            "Audit.pairedT",
+            "Audit.pairedVariance",
+            "Audit.pairedWitness",
+            "Audit.polynomialCertificate",
+            "Audit.rauAffine",
+            "Audit.rauLong",
+            "Audit.rauLongMeans",
+            "Audit.rauMeans",
+            "Audit.recoverAlpha",
+            "Audit.rejectIff",
+            "Audit.slicePositive",
+            "Audit.sqrtExponent",
+            "Audit.tCentral",
+            "Audit.tCoordDerivative",
+            "Audit.tCritical",
+            "Audit.tDerivative",
+            "Audit.tEndpoints",
+            "Audit.tSquaredF",
+            "Audit.tTwoDecreases",
+            "Audit.tUnitMass",
+            "Audit.tWeight",
+            "Audit.uniqueCut",
+            "Audit.unitIntegral",
+            "Audit.upperDecreases",
+            "Audit.upperDerivative",
+            "Audit.upperEndpoints",
+            "Audit.weightContinuous"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 15.0,
+          "stdout_file": "audit.ndjson"
+        }
+      ],
+      "export": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "bytes": 285632624,
+        "meta": {
+          "exporter": {
+            "name": "lean4export",
+            "version": "3.1.0"
+          },
+          "format": {
+            "version": "3.1.0"
+          },
+          "lean": {
+            "githash": "6be762c4573d467cf3159beda61a8e74cc269a36",
+            "version": "4.37.1"
+          }
+        },
+        "roots_checked_as_theorems": [
+          "Audit.adjIncreases",
+          "Audit.angleBounds",
+          "Audit.angularSupports",
+          "Audit.babyCisRau",
+          "Audit.babyDzExclusion",
+          "Audit.babyRauSeparation",
+          "Audit.babyWitness",
+          "Audit.betaJacobian",
+          "Audit.cancelCorrection",
+          "Audit.cncClosedBox",
+          "Audit.cncCorner",
+          "Audit.cncDzExclusion",
+          "Audit.cncEtaExclusion",
+          "Audit.cncMaximaRau",
+          "Audit.coordInverse",
+          "Audit.coordRange",
+          "Audit.correctedRatio",
+          "Audit.correlationBound",
+          "Audit.cosEnvelope",
+          "Audit.covariancePSD",
+          "Audit.differenceBounds",
+          "Audit.differentMinima",
+          "Audit.equalMarginalFit",
+          "Audit.etaFromMeans",
+          "Audit.fCritical",
+          "Audit.fDerivative",
+          "Audit.fEndpoints",
+          "Audit.fSlice",
+          "Audit.fUnitMass",
+          "Audit.fUpperDecreases",
+          "Audit.fisherLaw",
+          "Audit.futureDivergence",
+          "Audit.halfStep",
+          "Audit.intervalAmbiguity",
+          "Audit.invertEta",
+          "Audit.latentAmbiguity",
+          "Audit.lowerRaw",
+          "Audit.marginalExamples",
+          "Audit.massPositive",
+          "Audit.maximaSensitivity",
+          "Audit.moreTests",
+          "Audit.pairedT",
+          "Audit.pairedVariance",
+          "Audit.pairedWitness",
+          "Audit.polynomialCertificate",
+          "Audit.rauAffine",
+          "Audit.rauLong",
+          "Audit.rauLongMeans",
+          "Audit.rauMeans",
+          "Audit.recoverAlpha",
+          "Audit.rejectIff",
+          "Audit.slicePositive",
+          "Audit.sqrtExponent",
+          "Audit.tCentral",
+          "Audit.tCoordDerivative",
+          "Audit.tCritical",
+          "Audit.tDerivative",
+          "Audit.tEndpoints",
+          "Audit.tSquaredF",
+          "Audit.tTwoDecreases",
+          "Audit.tUnitMass",
+          "Audit.tWeight",
+          "Audit.uniqueCut",
+          "Audit.unitIntegral",
+          "Audit.upperDecreases",
+          "Audit.upperDerivative",
+          "Audit.upperEndpoints",
+          "Audit.weightContinuous"
+        ],
+        "sha256": "3f11c4b7f9f86e0639822fc01bced3e28138a6c3c0ba508aaf1e83bd82a99e55",
+        "theorem_records_in_closure": 33026
+      },
+      "objects": {
+        "Angular.olean": "1b87988302df9c9078558e54003239e4f4475bfb1d54985700eb45d5e2b4b3da",
+        "Fisher.olean": "7d7ec2d25aa7cf6f2147bfcb500ca166d7b37af55d92d4e3d108bfdd33b964c3",
+        "FisherLaw.olean": "7c0e0b7d4ebc70c2af3ccba16b7849f63a3f1f0fddf2e2554393ee168f9bb57f",
+        "Kernel.olean": "1558f1bc8c300bcacb00ba91ff7899023ad23040b26b27feb6a06bffb6361f8f",
+        "Paired.olean": "e0efc4209c1f0567793539a0a8d836ff0f263b91fa45dc65f5785b45b1753dee",
+        "Recheck.olean": "9b6c53df51cd1829c02ec7e5509262f69e54fc07fb6973f2ed0ff8e430b51e8c",
+        "Scores.olean": "ee66edaf85b6a6d1bf871337d12a466d9f7e11ad79b21503f33c6bf2369c5feb",
+        "Sidak.olean": "84cfb849651df53ed9206960140497203104ba3703605343159b2e6fcbc8a2cf",
+        "Squares.olean": "87479de6b9617f4fc7e616ad76340694a0aecacc82c2a2204e040c41871877c9",
+        "Student.olean": "9b3325002d5fd7e9e52696f7ac0d8bf180100391bc653cd0c5fab4c43331fe41",
+        "Witnesses.olean": "88762d77ba7c8370ab21bb224a531a84d652dc9a1a9d4b4755bb7b9241e09806"
+      },
+      "sources": {
+        "Angular.lean": "9763d701fe7b0edac17357544a9db4a1239703ff8bf5a570854dbeee5c6c8f12",
+        "Fisher.lean": "ce7d7f36bb933cdc873c385fb61f7c40e9a54588bc7e5dcadcab231cd5ce30de",
+        "FisherLaw.lean": "dbf5f9eae88c03072ba0e3810fbd1ca1f0fbc260e6d0e861e3dc09903f418a28",
+        "Inventory.lean": "cc89154977a0051aeab48054fcea944396a5d259a71f374128ebbfbeef5c3b3f",
+        "Kernel.lean": "ae5b9c6fb0d7967a5dd7269d22fdfd4a48691611e248488686d07e9acb14b3dd",
+        "Paired.lean": "73c63e59c8239b9e7e10965c2460049c79cb04ff86c849e6b1bde6502fab930d",
+        "Recheck.lean": "bde1c19f93d2c924156c0eb3e398a3a0e6890ae373dc2c5cff4f0da6b567c957",
+        "Scores.lean": "9cf45e513b9b2c01b0e3d432296b8d90c457b88ce5e4dad40f807da91410805e",
+        "Sidak.lean": "c1a220a027f926c46d0de69676791dd8e722a070fec96d570790ad0ccb884c16",
+        "Squares.lean": "583b3de6cebe4f44c17d98c91f937d040d58ef4d177e81a292b8c4790ed4afb5",
+        "Student.lean": "aeee917ff02fd2fe05188b79d129e59e28b9a178b3761c1857ab63a3ac133cd4",
+        "Witnesses.lean": "38a1e1c6d157715ea86337b567ce2839139c0cc600b5da4dcad947ab892d653c"
+      }
+    },
+    "B": {
+      "commands": [
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Kernel.olean",
+            "Kernel.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.87,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Fisher.olean",
+            "Fisher.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.75,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Student.olean",
+            "Student.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.74,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "FisherLaw.olean",
+            "FisherLaw.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.58,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Angular.olean",
+            "Angular.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 3.29,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Scores.olean",
+            "Scores.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 2.68,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Paired.olean",
+            "Paired.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.61,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Squares.olean",
+            "Squares.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.56,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Sidak.olean",
+            "Sidak.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.31,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Witnesses.olean",
+            "Witnesses.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.23,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "-j2",
+            "-o",
+            "Recheck.olean",
+            "Recheck.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.31,
+          "stdout_file": null
+        },
+        {
+          "command": [
+            "lean",
+            "Inventory.lean"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 1.76,
+          "stdout_file": "inventory.ndjson"
+        },
+        {
+          "command": [
+            "leanexport",
+            "Recheck",
+            "--",
+            "Audit.adjIncreases",
+            "Audit.angleBounds",
+            "Audit.angularSupports",
+            "Audit.babyCisRau",
+            "Audit.babyDzExclusion",
+            "Audit.babyRauSeparation",
+            "Audit.babyWitness",
+            "Audit.betaJacobian",
+            "Audit.cancelCorrection",
+            "Audit.cncClosedBox",
+            "Audit.cncCorner",
+            "Audit.cncDzExclusion",
+            "Audit.cncEtaExclusion",
+            "Audit.cncMaximaRau",
+            "Audit.coordInverse",
+            "Audit.coordRange",
+            "Audit.correctedRatio",
+            "Audit.correlationBound",
+            "Audit.cosEnvelope",
+            "Audit.covariancePSD",
+            "Audit.differenceBounds",
+            "Audit.differentMinima",
+            "Audit.equalMarginalFit",
+            "Audit.etaFromMeans",
+            "Audit.fCritical",
+            "Audit.fDerivative",
+            "Audit.fEndpoints",
+            "Audit.fSlice",
+            "Audit.fUnitMass",
+            "Audit.fUpperDecreases",
+            "Audit.fisherLaw",
+            "Audit.futureDivergence",
+            "Audit.halfStep",
+            "Audit.intervalAmbiguity",
+            "Audit.invertEta",
+            "Audit.latentAmbiguity",
+            "Audit.lowerRaw",
+            "Audit.marginalExamples",
+            "Audit.massPositive",
+            "Audit.maximaSensitivity",
+            "Audit.moreTests",
+            "Audit.pairedT",
+            "Audit.pairedVariance",
+            "Audit.pairedWitness",
+            "Audit.polynomialCertificate",
+            "Audit.rauAffine",
+            "Audit.rauLong",
+            "Audit.rauLongMeans",
+            "Audit.rauMeans",
+            "Audit.recoverAlpha",
+            "Audit.rejectIff",
+            "Audit.slicePositive",
+            "Audit.sqrtExponent",
+            "Audit.tCentral",
+            "Audit.tCoordDerivative",
+            "Audit.tCritical",
+            "Audit.tDerivative",
+            "Audit.tEndpoints",
+            "Audit.tSquaredF",
+            "Audit.tTwoDecreases",
+            "Audit.tUnitMass",
+            "Audit.tWeight",
+            "Audit.uniqueCut",
+            "Audit.unitIntegral",
+            "Audit.upperDecreases",
+            "Audit.upperDerivative",
+            "Audit.upperEndpoints",
+            "Audit.weightContinuous"
+          ],
+          "exit": 0,
+          "messages": "",
+          "seconds": 14.8,
+          "stdout_file": "audit.ndjson"
+        }
+      ],
+      "export": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "bytes": 285632624,
+        "meta": {
+          "exporter": {
+            "name": "lean4export",
+            "version": "3.1.0"
+          },
+          "format": {
+            "version": "3.1.0"
+          },
+          "lean": {
+            "githash": "6be762c4573d467cf3159beda61a8e74cc269a36",
+            "version": "4.37.1"
+          }
+        },
+        "roots_checked_as_theorems": [
+          "Audit.adjIncreases",
+          "Audit.angleBounds",
+          "Audit.angularSupports",
+          "Audit.babyCisRau",
+          "Audit.babyDzExclusion",
+          "Audit.babyRauSeparation",
+          "Audit.babyWitness",
+          "Audit.betaJacobian",
+          "Audit.cancelCorrection",
+          "Audit.cncClosedBox",
+          "Audit.cncCorner",
+          "Audit.cncDzExclusion",
+          "Audit.cncEtaExclusion",
+          "Audit.cncMaximaRau",
+          "Audit.coordInverse",
+          "Audit.coordRange",
+          "Audit.correctedRatio",
+          "Audit.correlationBound",
+          "Audit.cosEnvelope",
+          "Audit.covariancePSD",
+          "Audit.differenceBounds",
+          "Audit.differentMinima",
+          "Audit.equalMarginalFit",
+          "Audit.etaFromMeans",
+          "Audit.fCritical",
+          "Audit.fDerivative",
+          "Audit.fEndpoints",
+          "Audit.fSlice",
+          "Audit.fUnitMass",
+          "Audit.fUpperDecreases",
+          "Audit.fisherLaw",
+          "Audit.futureDivergence",
+          "Audit.halfStep",
+          "Audit.intervalAmbiguity",
+          "Audit.invertEta",
+          "Audit.latentAmbiguity",
+          "Audit.lowerRaw",
+          "Audit.marginalExamples",
+          "Audit.massPositive",
+          "Audit.maximaSensitivity",
+          "Audit.moreTests",
+          "Audit.pairedT",
+          "Audit.pairedVariance",
+          "Audit.pairedWitness",
+          "Audit.polynomialCertificate",
+          "Audit.rauAffine",
+          "Audit.rauLong",
+          "Audit.rauLongMeans",
+          "Audit.rauMeans",
+          "Audit.recoverAlpha",
+          "Audit.rejectIff",
+          "Audit.slicePositive",
+          "Audit.sqrtExponent",
+          "Audit.tCentral",
+          "Audit.tCoordDerivative",
+          "Audit.tCritical",
+          "Audit.tDerivative",
+          "Audit.tEndpoints",
+          "Audit.tSquaredF",
+          "Audit.tTwoDecreases",
+          "Audit.tUnitMass",
+          "Audit.tWeight",
+          "Audit.uniqueCut",
+          "Audit.unitIntegral",
+          "Audit.upperDecreases",
+          "Audit.upperDerivative",
+          "Audit.upperEndpoints",
+          "Audit.weightContinuous"
+        ],
+        "sha256": "3f11c4b7f9f86e0639822fc01bced3e28138a6c3c0ba508aaf1e83bd82a99e55",
+        "theorem_records_in_closure": 33026
+      },
+      "objects": {
+        "Angular.olean": "1b87988302df9c9078558e54003239e4f4475bfb1d54985700eb45d5e2b4b3da",
+        "Fisher.olean": "7d7ec2d25aa7cf6f2147bfcb500ca166d7b37af55d92d4e3d108bfdd33b964c3",
+        "FisherLaw.olean": "7c0e0b7d4ebc70c2af3ccba16b7849f63a3f1f0fddf2e2554393ee168f9bb57f",
+        "Kernel.olean": "1558f1bc8c300bcacb00ba91ff7899023ad23040b26b27feb6a06bffb6361f8f",
+        "Paired.olean": "e0efc4209c1f0567793539a0a8d836ff0f263b91fa45dc65f5785b45b1753dee",
+        "Recheck.olean": "9b6c53df51cd1829c02ec7e5509262f69e54fc07fb6973f2ed0ff8e430b51e8c",
+        "Scores.olean": "ee66edaf85b6a6d1bf871337d12a466d9f7e11ad79b21503f33c6bf2369c5feb",
+        "Sidak.olean": "84cfb849651df53ed9206960140497203104ba3703605343159b2e6fcbc8a2cf",
+        "Squares.olean": "87479de6b9617f4fc7e616ad76340694a0aecacc82c2a2204e040c41871877c9",
+        "Student.olean": "9b3325002d5fd7e9e52696f7ac0d8bf180100391bc653cd0c5fab4c43331fe41",
+        "Witnesses.olean": "88762d77ba7c8370ab21bb224a531a84d652dc9a1a9d4b4755bb7b9241e09806"
+      },
+      "sources": {
+        "Angular.lean": "9763d701fe7b0edac17357544a9db4a1239703ff8bf5a570854dbeee5c6c8f12",
+        "Fisher.lean": "ce7d7f36bb933cdc873c385fb61f7c40e9a54588bc7e5dcadcab231cd5ce30de",
+        "FisherLaw.lean": "dbf5f9eae88c03072ba0e3810fbd1ca1f0fbc260e6d0e861e3dc09903f418a28",
+        "Inventory.lean": "cc89154977a0051aeab48054fcea944396a5d259a71f374128ebbfbeef5c3b3f",
+        "Kernel.lean": "ae5b9c6fb0d7967a5dd7269d22fdfd4a48691611e248488686d07e9acb14b3dd",
+        "Paired.lean": "73c63e59c8239b9e7e10965c2460049c79cb04ff86c849e6b1bde6502fab930d",
+        "Recheck.lean": "bde1c19f93d2c924156c0eb3e398a3a0e6890ae373dc2c5cff4f0da6b567c957",
+        "Scores.lean": "9cf45e513b9b2c01b0e3d432296b8d90c457b88ce5e4dad40f807da91410805e",
+        "Sidak.lean": "c1a220a027f926c46d0de69676791dd8e722a070fec96d570790ad0ccb884c16",
+        "Squares.lean": "583b3de6cebe4f44c17d98c91f937d040d58ef4d177e81a292b8c4790ed4afb5",
+        "Student.lean": "aeee917ff02fd2fe05188b79d129e59e28b9a178b3761c1857ab63a3ac133cd4",
+        "Witnesses.lean": "38a1e1c6d157715ea86337b567ce2839139c0cc600b5da4dcad947ab892d653c"
+      }
+    }
+  },
+  "checker_input": "A/audit.ndjson",
+  "checks": [
+    {
+      "command": [
+        "leanchecker",
+        "--from-export",
+        "audit.ndjson"
+      ],
+      "exit": 0,
+      "messages": "Lean default kernel accepts the solution\n",
+      "seconds": 44.3,
+      "stdout_file": null
+    },
+    {
+      "command": [
+        "leanchecker-paranoid",
+        "--from-export",
+        "audit.ndjson"
+      ],
+      "exit": 0,
+      "messages": "Lean default kernel accepts the solution\n",
+      "seconds": 52.29,
+      "stdout_file": null
+    },
+    {
+      "command": [
+        "lean4lean",
+        "--import",
+        "audit.ndjson"
+      ],
+      "exit": 0,
+      "messages": "checked 42980 declarations\n",
+      "seconds": 62.67,
+      "stdout_file": null
+    },
+    {
+      "command": [
+        "nanoda_bin",
+        "allowed.json"
+      ],
+      "exit": 0,
+      "messages": "theorem Audit.cncMaximaRau (k n : Fin (OfNat.ofNat 10) → Real)\n  (hn : (forall (i : Fin (OfNat.ofNat 10)), LE.le (OfNat.ofNat 25) (n i)))\n  (hk : (forall (i : Fin (OfNat.ofNat 10)), LE.le (OfNat.ofNat 0) (k i)))\n  (hu : (forall (i : Fin (OfNat.ofNat 10)), LE.le (k i) (n i)))\n  (hp :\n    LE.le (OfScientific.ofScientific 8135 Bool.true 2)\n      (HDiv.hDiv\n        (Finset.sum Finset.univ (fun (i : Fin (OfNat.ofNat 10)) => HMul.hMul (OfNat.ofNat 100) (HDiv.hDiv (k i) (n i))))\n        (OfNat.ofNat 10)))\n  (hr :\n    LE.le\n      (HDiv.hDiv (Finset.sum Finset.univ (fun (i : Fin (OfNat.ofNat 10)) => Audit.score (k i) (n i))) (OfNat.ofNat 10))\n      (OfScientific.ofScientific 7825 Bool.true 2)) :\n  False :=\n  _\n\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 44905 declarations with no errors\n",
+      "seconds": 9.17,
+      "stdout_file": null
+    },
+    {
+      "command": [
+        "con-ron",
+        "--verified",
+        "--jobs=6",
+        "audit.ndjson"
+      ],
+      "exit": 0,
+      "messages": "con-ron: accepted 42983 declarations (--verified)\n",
+      "seconds": 5.7,
+      "stdout_file": null
+    },
+    {
+      "command": [
+        "con-leche",
+        "--verified",
+        "--jobs=6",
+        "audit.ndjson"
+      ],
+      "exit": 0,
+      "messages": "con-leche: accepted 42983 declarations (--verified)\ncon-leche: stats: phases: parse 0.6s (index 0.0s), check 5.4s\ncon-leche: stats: check pool: 5.475s wall, 6 workers, 42983 records, busy 32.720s (99.5%); tail 0.016s after the last start, 6 busy then, 0.020s worker-time in it (20.2%)\ncon-leche: stats: peak RSS 0.44 GiB\n",
+      "seconds": 6.14,
+      "stdout_file": null
+    }
+  ],
+  "controls": [
+    {
+      "actual": "Rejected by Lean",
+      "alteration": "0.901 < viaF f a b",
+      "command": [
+        "lean",
+        "-j2",
+        "Changed.lean"
+      ],
+      "exit": 1,
+      "expected": "Rejected by Lean",
+      "messages": "Changed.lean:46:2: error: linarith failed to find a contradiction\nf a b : ℝ\nhf : 77.405 ≤ f\nha : 2.05 ≤ a\nhb : 0 < b\nhu : b ≤ 18.45\nh : 77.405 * 2.05 ≤ f * a\na✝ : f * a ≤ 0.901 * (f * a + b)\n⊢ False\nfailed\n",
+      "module": "Squares",
+      "original": "0.895 < viaF f a b",
+      "seconds": 1.87,
+      "stdout_file": null
+    },
+    {
+      "actual": "Rejected by Lean",
+      "alteration": "adj 2 (39/1000) < 5/100",
+      "command": [
+        "lean",
+        "-j2",
+        "Changed.lean"
+      ],
+      "exit": 1,
+      "expected": "Rejected by Lean",
+      "messages": "Changed.lean:49:57: error: unsolved goals\n⊢ False\n",
+      "module": "Sidak",
+      "original": "adj 2 (39/1000) > 5/100",
+      "seconds": 1.42,
+      "stdout_file": null
+    },
+    {
+      "actual": "Rejected by Lean",
+      "alteration": "78.756 ≤ (∑ i, y i)/10",
+      "command": [
+        "lean",
+        "-j2",
+        "Changed.lean"
+      ],
+      "exit": 1,
+      "expected": "Rejected by Lean",
+      "messages": "Changed.lean:46:2: error: linarith failed to find a contradiction\nx y : Fin 10 → ℝ\nha : ∀ (i : Fin 10), 1.3 * x i - 27 ≤ y i\nhm : 81.35 ≤ (∑ i, x i) / 10\nh : 13 / 10 * ∑ i, x i ≤ ∑ i, y i + 270\na✝ : (∑ i, y i) / 10 < 78.756\n⊢ False\nfailed\n",
+      "module": "Scores",
+      "original": "78.755 ≤ (∑ i, y i)/10",
+      "seconds": 3.31,
+      "stdout_file": null
+    },
+    {
+      "actual": "Rejected by Lean",
+      "alteration": "curve 10 22 = 809",
+      "command": [
+        "lean",
+        "-j2",
+        "Changed.lean"
+      ],
+      "exit": 1,
+      "expected": "Rejected by Lean",
+      "messages": "Changed.lean:36:28: error: Tactic `decide` proved that the proposition\n  curve 10 22 = 809\nis false\n",
+      "module": "Witnesses",
+      "original": "curve 10 22 = 808",
+      "seconds": 1.45,
+      "stdout_file": null
+    }
+  ],
+  "end_utc": "2026-12-22T10:49:45+00:00",
+  "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "start_utc": "2026-12-22T10:48:14+00:00",
+  "system": [
+    "Linux",
+    "x86_64"
+  ],
+  "toolchain": {
+    "lean": "4.37.1",
+    "lean_commit": "6be762c4573d467cf3159beda61a8e74cc269a36",
+    "mathlib_commit": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "mathlib_manifest_sha256": "9b9a15f25da3271e750132480ff2d3e7edcee3570b13cb7ef60e907bb5e55527",
+    "mathlib_tag": "v4.37.1",
+    "packages": [
+      {
+        "name": "plausible",
+        "rev": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+        "url": "https://github.com/leanprover-community/plausible"
+      },
+      {
+        "name": "LeanSearchClient",
+        "rev": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+        "url": "https://github.com/leanprover-community/LeanSearchClient"
+      },
+      {
+        "name": "importGraph",
+        "rev": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+        "url": "https://github.com/leanprover-community/import-graph"
+      },
+      {
+        "name": "proofwidgets",
+        "rev": "b73b2425e20b658d63cd5ae2ed30be6348834470",
+        "url": "https://github.com/leanprover-community/ProofWidgets4"
+      },
+      {
+        "name": "aesop",
+        "rev": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+        "url": "https://github.com/leanprover-community/aesop"
+      },
+      {
+        "name": "Qq",
+        "rev": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+        "url": "https://github.com/leanprover-community/quote4"
+      },
+      {
+        "name": "batteries",
+        "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+        "url": "https://github.com/leanprover-community/batteries"
+      },
+      {
+        "name": "Cli",
+        "rev": "34f029c3662d55f9d83b8231c636030769aaa555",
+        "url": "https://github.com/leanprover/lean4-cli"
+      }
+    ]
+  }
+}

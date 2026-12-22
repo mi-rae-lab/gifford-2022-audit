@@ -1,0 +1,5 @@
+repository,tag,utc,status,published,draft,prerelease,asset_names,page
+shannon-1995,v1.2.0,2026-12-22T10:45:57.387999+00:00,200,2026-12-22T05:46:55Z,False,False,,https://github.com/mi-rae-lab/shannon-1995-audit/releases/tag/v1.2.0
+friesen-2001,v1.2.0,2026-12-22T10:45:57.664209+00:00,200,2026-12-22T07:36:03Z,False,False,df-thresholds.svg|friesen-four-tests-v1.2.0.zip,https://github.com/mi-rae-lab/friesen-2001-audit/releases/tag/v1.2.0
+berg-2021,v1.1.1,2026-12-22T10:45:57.929945+00:00,200,2026-12-22T09:37:50Z,False,False,ABSTRACT.md|berg-2021-audit-v1.1.1.zip|berg-2021-audit-v1.1.1.zip.sha256|CITATION.cff|crosschecks.svg|effect.svg|paired.svg|recognition.svg,https://github.com/mi-rae-lab/berg-2021-audit/releases/tag/v1.1.1
+berg-2019,v1.0.0,2026-12-22T10:45:58.203013+00:00,200,2026-12-22T10:17:03Z,False,False,ABSTRACT.md|berg-2019-audit-v1.0.0.zip|berg-2019-audit-v1.0.0.zip.sha256|CITATION.cff|citations.png|consistency.png|maxima.png|tasks.png,https://github.com/mi-rae-lab/berg-2019-audit/releases/tag/v1.0.0

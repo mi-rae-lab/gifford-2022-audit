@@ -1,0 +1,111 @@
+{
+  "clean_exit": 0,
+  "mutations": [
+    {
+      "case": "printed value",
+      "file": "data/means.csv",
+      "detection": "recalculation",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "strict inequality",
+      "file": "results/contrasts.csv",
+      "detection": "recalculation",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "decimal bound",
+      "file": "data/ledger.csv",
+      "detection": "recalculation",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "task",
+      "file": "results/contrasts.csv",
+      "detection": "recalculation",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "condition",
+      "file": "results/contrasts.csv",
+      "detection": "recalculation",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "SD versus SEM",
+      "file": "data/fig2.csv",
+      "detection": "unit",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "Sidak method",
+      "file": "results/sidak.csv",
+      "detection": "identity",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "equivalence claim",
+      "file": "README.md",
+      "detection": "claim lock",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "theorem proposition",
+      "file": "lean/Scores.lean",
+      "detection": "proof source digest",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "citation",
+      "file": "data/citations.csv",
+      "detection": "claim lock",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "CSV shape",
+      "file": "data/citations.csv",
+      "detection": "row shape",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "figure",
+      "file": "figures/means.png",
+      "detection": "PNG format",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "abstract",
+      "file": "ABSTRACT.md",
+      "detection": "cross-file text",
+      "content_exit": 1,
+      "additional_manifest_run_exit": null
+    },
+    {
+      "case": "permutation of images",
+      "file": "figures/means.png",
+      "detection": "manifest only",
+      "content_exit": 0,
+      "additional_manifest_run_exit": 1
+    },
+    {
+      "case": "checksum",
+      "file": "SHA256SUMS",
+      "detection": "manifest only",
+      "content_exit": 0,
+      "additional_manifest_run_exit": 1
+    }
+  ],
+  "recovery_exit": 0
+}

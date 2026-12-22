@@ -1,0 +1,5 @@
+[['implant_age_years', 10, Decimal('23.3'), '2.33', Decimal('1.1'), Decimal('5.8'), '2.3'], ['enrollment_age_years', 10, Decimal('116.6'), '11.66', Decimal('8.5'), Decimal('15.3'), '11.7'], ['distance_mm', 9, Decimal('4.67'), '0.5188888888888888888888888889', Decimal('0.38'), Decimal('0.73'), '0.52'], ['active', 10, Decimal('212'), '21.2', Decimal('18'), Decimal('22'), '21.2'], ['maxima', 10, Decimal('111'), '11.1', Decimal('8'), Decimal('14'), '11.1']]
+Array totals {'CI512': 6, 'CI532': 1, 'CI24RE(CA)': 3}
+Location totals {'ST': 4, 'SV': 1, 'unscanned': 1, 'SV-ST-SV': 1, 'ST-SV': 3}
+Everyday maxima totals {'10': 3, '14': 1, '8': 1, '12': 4, '11': 1}
+PMC byte identity, Table 1 aggregates, 14 displayed mean pairs, omnibus, pairwise and rate strings and correlation signs checked.

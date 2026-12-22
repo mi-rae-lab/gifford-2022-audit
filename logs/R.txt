@@ -1,0 +1,10 @@
+[1] "R version 4.5.2 (2025-10-31)"
+     task test             reference
+1     CNC    F 8.424001391376402e-10
+2     CNC    t 3.989788666934836e-02
+3     CNC    r 4.328453267094823e-01
+4 BabyBio    F 1.348909797149655e-09
+5 BabyBio    t 1.396841183912775e-01
+6 BabyBio    r 1.016040778633450e-01
+Critical t9 2.262157162798, CNC F 3.489210938821, BabyBio F 3.843483956759
+[1] "Tail, partial eta, equivalence and Sidak comparisons passed"

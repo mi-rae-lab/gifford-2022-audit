@@ -1,0 +1,16 @@
+{
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "R": "4.5.2",
+  "binary_sha256": {
+    "python3.14": "52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41",
+    "pdftotext": "4f7ead0d77e5ed9016f7af415eabf65a3a9ff20d72e51c6d1437677895f3100f",
+    "pdfimages": "14618bd648d82c2b8a57397b0f1d0d5d207bbc77402ec5bcc01d3536f8641ff1",
+    "R": "e32c820cbc8cd6f5cc571130b8fae12b924814e94a24b45db86fd0f64ee378a4",
+    "libR.so": "d061cbcd9cb902753eea10c1d77619c6805ca275af4035927634ee2819fc3c6d"
+  },
+  "os": "Linux",
+  "kernel": "7.0.0-48-generic",
+  "machine": "x86_64",
+  "git": "git version 2.53.0",
+  "poppler": "pdftotext version 26.01.0"
+}

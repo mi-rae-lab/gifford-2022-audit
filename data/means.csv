@@ -1,0 +1,15 @@
+task,map,analysis,percent,RAU,B
+CNC,C4,main,16.6,16.3,BCM1
+CNC,C8,main,56.8,56.5,BCM2
+CNC,C12,main,70.6,70.2,BCM3
+CNC,C16,main,74.8,73.9,BCM4
+CNC,M16,main,84.8,85.8,BCM5
+CNC,M8,paired,81.4,78.2,BCP1
+CNC,M16,paired,84.8,85.8,BCP2
+BabyBio,C4,main,14.3,8.4,BBM1
+BabyBio,C8,main,73.0,73.2,BBM2
+BabyBio,C12,main,85.4,87.1,BBM3
+BabyBio,C16,main,86.5,87.1,BBM4
+BabyBio,M16,main,90.7,96.6,BBM5
+BabyBio,M8,paired,88.8,92.6,BBP1
+BabyBio,M16,paired,90.7,96.2,BBP2

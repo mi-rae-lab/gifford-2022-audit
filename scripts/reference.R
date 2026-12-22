@@ -1,0 +1,22 @@
+# Second implementation from printed inputs, in base R.
+p <- read.csv("results/tails.csv")
+f <- c(77.41,112.8)
+u <- c(2.1,1.7)
+v <- c(18.4,15.4)
+tt <- c(2.4,1.62)
+rr <- c(-0.30,-0.58)
+ref <- as.vector(rbind(pf(f,u,v,lower.tail=FALSE),2*pt(-abs(tt),9),
+                 2*pt(-abs(rr)*sqrt(7/(1-rr^2)),7)))
+stopifnot(max(abs(ref/p$grid_low-1))<1e-12)
+eta <- read.csv("results/eta.csv")
+stopifnot(max(abs(eta$center-f*u/(f*u+v)))<1e-14)
+e <- read.csv("results/equivalence.csv")
+se <- e$hypothetical_paired_sd/sqrt(10)
+stopifnot(max(abs(e$TOST_p-pmax(pt((e$pp-e$margin)/se,9),
+     pt(-(e$pp+e$margin)/se,9))))<1e-12)
+s <- read.csv("results/sidak.csv")
+stopifnot(max(abs(s$adjusted_if_raw+expm1(s$family*log1p(-s$input))))<1e-14)
+print(R.version.string)
+print(data.frame(task=p$task,test=p$test,reference=ref),digits=16)
+cat(sprintf("Critical t9 %.12f, CNC F %.12f, BabyBio F %.12f\n",qt(.975,9),qf(.95,u[1],v[1]),qf(.95,u[2],v[2])))
+print("Tail, partial eta, equivalence and Sidak comparisons passed")
